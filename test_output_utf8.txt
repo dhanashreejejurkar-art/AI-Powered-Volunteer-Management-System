@@ -1,0 +1,20 @@
+﻿Running Classifier Tests...
+
+Input: "Co"
+Result: "Technical Support"
+------------------------------------------------
+Input: "Nurs"
+Result: "Medical"
+------------------------------------------------
+Input: "Swim"
+Result: "Ghat Protection"
+------------------------------------------------
+Input: "Comp"
+Result: "Technical Support"
+------------------------------------------------
+Input: "Cooking"
+Result: "Food Delivery"
+------------------------------------------------
+Input: "Nothing"
+Result: "Unassigned"
+------------------------------------------------
